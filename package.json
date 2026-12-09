@@ -1,0 +1,17 @@
+{
+  "name": "ai-youtube-shorts-automation",
+  "version": "1.0.0",
+  "description": "Fully autonomous AI-powered YouTube Shorts media system",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:dashboard\"",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:dashboard": "cd dashboard && npm run dev",
+    "install:all": "cd backend && npm install && cd ../dashboard && npm install",
+    "pipeline": "cd backend && npm run pipeline",
+    "pipeline:dry": "cd backend && npm run pipeline:dry"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
